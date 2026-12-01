@@ -25,7 +25,7 @@ outside the Game.
 The Game is free and supported by ads served by **Google AdMob** (Google LLC). It shows:
 
 - an optional **rewarded video ad** when you choose "Continue · Watch ad" after a run ends, and
-- a **full-screen (interstitial) ad** only if you restart more than five times within two minutes.
+- a **full-screen (interstitial) ad** only if you restart more than five times within five minutes.
 
 There are no banner ads. To deliver, measure and protect these ads, the Google Mobile Ads SDK built
 into the Game may automatically collect and send to Google:
