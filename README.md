@@ -1,11 +1,11 @@
 # Public pages for my games and apps
 
 Privacy policies, terms of use and support pages, served with GitHub Pages at
-**https://bayuajimp.github.io/**. Only public text lives here: no game source code, no keys.
+**https://bayuajimp.github.io/public-temp/**. Only public text lives here: no game source code, no keys.
 
 | App | Privacy | Terms | Support |
 |---|---|---|---|
-| Glass Courier | [/glass-courier/privacy/](https://bayuajimp.github.io/glass-courier/privacy/) | [/glass-courier/terms/](https://bayuajimp.github.io/glass-courier/terms/) | [/glass-courier/support/](https://bayuajimp.github.io/glass-courier/support/) |
+| Glass Courier | [/glass-courier/privacy/](https://bayuajimp.github.io/public-temp/glass-courier/privacy/) | [/glass-courier/terms/](https://bayuajimp.github.io/public-temp/glass-courier/terms/) | [/glass-courier/support/](https://bayuajimp.github.io/public-temp/glass-courier/support/) |
 
 ## Layout
 
@@ -25,7 +25,7 @@ style.css                shared look, light and dark mode, no scripts or trackin
 1. `cp -r _src/_template _src/my-new-app` (lowercase, dashes; this becomes the URL).
 2. Fill `_src/my-new-app/app.env` and edit the three `.md` files.
 3. `python3 tools/build.py` (install pandoc first: `brew install pandoc`).
-4. Commit and push. The pages appear at `https://bayuajimp.github.io/my-new-app/privacy/` and so on
+4. Commit and push. The pages appear at `https://bayuajimp.github.io/public-temp/my-new-app/privacy/` and so on
    within a minute or two.
 
 ## Change a policy
