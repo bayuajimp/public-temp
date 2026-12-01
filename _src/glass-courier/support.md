@@ -27,7 +27,7 @@ Open **Settings → Graphics** and choose **Low**. **Auto** switches to Low by i
 that your device is struggling.
 
 **Why did an ad appear?**
-A full-screen ad is shown only if you restart more than five times within two minutes. Rewarded
+A full-screen ad is shown only if you restart more than five times within five minutes. Rewarded
 video ads appear only when you choose **Continue · Watch ad**, up to three times per run.
 
 **How do I stop personalized ads?**
